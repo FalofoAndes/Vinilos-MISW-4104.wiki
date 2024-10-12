@@ -62,4 +62,13 @@
 |Inicio |Lunes(No festivos)-Martes| 1h| Planning de la semana|
 |Dailys | Miercoles - Viernes | 20m | Validación de tareas y actualización en tablero |
 |Retrospectiva| Ultimo viernes de la iteración |2h |Estrella de mar | 
+
+## Herramientas de comunicación
+
+|Nombre|Uso|
+|--|--|
+|Slack| Chat y sesiones no grabadas|
+|Temas| Sesiones grabadas|
+|Whatsapp| Chat |
+
  
