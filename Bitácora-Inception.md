@@ -1,8 +1,43 @@
-# Bitácora Inception
+# Bitácora de Inception
 
-## Reunión 1 09/10/2024
-1. Se crean secciones en la wiki
-2. Se crea tablero en proyecto 
-3. Se crean milestones para los sprints
-4. Se crea el backlog en la wiki
-5. Se crean tareas en el tablero
+### **Reunión 1 - 09/10/2024**
+
+1. **Creación de Secciones en la Wiki**  
+   - Se estructuraron las principales áreas de documentación en la wiki del proyecto, incluyendo: 
+     - Inception
+     - Sprint 1
+     - Sprint 2
+     - Sprint 3
+     
+  
+2. **Configuración del Tablero del Proyecto**  
+   - Se estableció un tablero en la herramienta de gestión de proyectos con las siguientes columnas:
+     - **To Do**
+     - **Diseño**
+     - **Implementación**
+     - **Integración**
+     - **Pruebas**
+     - **Done**
+
+3. **Definición de Milestones para los Sprints**  
+   - Se definieron los milestones para cada sprint del proyecto, alineados con las entregas parciales y revisiones. Los milestones están divididos en:
+     - **Sprint 1**
+     - **Sprint 2**
+     - **Sprint 3**
+
+4. **Creación del Backlog en la Wiki**  
+   - Se trasladó el backlog inicial a la wiki, incluyendo una lista detallada de funcionalidades y tareas priorizadas. Se incluyeron descripciones para cada ítem, indicando los puntos de historia.
+
+5. **Asignación de Tareas en el Tablero**  
+   - Las tareas del backlog fueron migradas al tablero, asignando responsables y fechas de entrega tentativas para cada una.
+
+---
+
+### **Reunión 2 - 12/10/2024**
+
+6. **Creación del Contrato de Equipo**  
+   - Se redactó un contrato de equipo que incluye:
+     - **Acuerdos de trabajo**: Responsabilidades compartidas y compromiso individual.
+     - **Metodología de trabajo**: Se definió el uso de Scrum como marco de trabajo, con reuniones diarias y retrospectivas al finalizar cada sprint.
+     - **Repositorios**: Estructura y normas para la gestión del código en los repositorios. Se eligió GitHub como la plataforma principal para el control de versiones.
+     - **Herramientas de comunicación**: Uso de Slack y reuniones semanales por videollamada para seguimiento del proyecto.
