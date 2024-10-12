@@ -4,4 +4,4 @@
 2. [Contrato de equipo](Contrato-de-equipo)
 
 
-* [Bitácora Inception](Bitácora-Inception)
+* [Bitácora Inception](Bitacora-Inception)
