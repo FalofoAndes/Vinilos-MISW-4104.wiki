@@ -41,3 +41,13 @@
      - **Metodología de trabajo**: Se definió el uso de Scrum como marco de trabajo, con reuniones diarias y retrospectivas al finalizar cada sprint.
      - **Repositorios**: Estructura y normas para la gestión del código en los repositorios. Se eligió GitHub como la plataforma principal para el control de versiones.
      - **Herramientas de comunicación**: Uso de Slack y reuniones semanales por videollamada para seguimiento del proyecto.
+
+### **Reunión 3 - 16/10/2024**
+
+7. **Primera reunión de la semana 2**
+   - Se revisa la documentación y las tareas de la semana 2.
+   - Se asignan las tareas correspondientes a las 8 historias de usuario en el tablero.
+   - Se crean las cuentas en Figma utilizando el correo institucional.
+   - Se crea un espacio de trabajo en Figma.
+   - Se asignan los wireframes para las 8 historias de usuario.
+ 
