@@ -50,4 +50,11 @@
    - Se crean las cuentas en Figma utilizando el correo institucional.
    - Se crea un espacio de trabajo en Figma.
    - Se asignan los wireframes para las 8 historias de usuario.
+
+### **Reunión 4 - 19/10/2024**
+8. ** Ultima reunión de la semana 2**
+    - Se termina en grupo los wireframes
+    - Se toman decisiones de cambio en la reasignación de las tareas del tablero
+    - Se agrega el diseño UX/UI en el backlog de historias de usuario
+    - Se realiza el envió de las tareas en Coursera 
  
