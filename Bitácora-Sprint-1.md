@@ -1,1 +1,0 @@
-# Bitácora Sprint 1
