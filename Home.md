@@ -1,4 +1,4 @@
-# Proyecto Vinilos 
+# Proyecto Vinilos - **G18**
 
 ## Integrantes
 
