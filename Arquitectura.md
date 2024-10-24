@@ -3,7 +3,7 @@
 ## Diagrama de Componentes
 
 ## Diagrama de Contexto
-![DiagramasVinilos](https://github.com/user-attachments/assets/b36d9c62-1013-44b0-830b-5b16a9fdb7b4)
+![DiagramasVinilos (1)](https://github.com/user-attachments/assets/bf3ed2ad-011e-4d3a-8f1e-6f9e3aa10ea5)
 
 
 ## Modelo de Datos
