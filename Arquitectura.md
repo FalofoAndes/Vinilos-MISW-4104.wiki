@@ -1,6 +1,8 @@
 # Arquitectura
 
 ## Diagrama de Componentes
+![image](https://github.com/user-attachments/assets/7714e385-9cd3-4b00-92a5-2e5aebdcc468)
+
 
 ## Diagrama de Contexto
 ![DiagramasVinilos (1)](https://github.com/user-attachments/assets/bf3ed2ad-011e-4d3a-8f1e-6f9e3aa10ea5)
