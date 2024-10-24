@@ -5,3 +5,5 @@
 ## Diagrama de Contexto
 
 ## Modelo de Datos
+
+## Modelo de GUI
