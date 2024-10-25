@@ -1,8 +1,5 @@
 # **Plan de Pruebas para la App Mobile "Vinilos"**
 
----
-
-
 ## **1. Introducción**
    - **Objetivo del Plan de Pruebas**: Validar la correcta implementación y funcionamiento de la app mobile "Vinilos", asegurando que la arquitectura MVVM se implemente adecuadamente y que las funcionalidades clave se comporten como se espera.
    - **Alcance del Proyecto**: Evaluar la calidad del código utilizando análisis estático con Lint, verificar funcionalidades críticas mediante pruebas de reconocimiento, y realizar pruebas de flujo completo (E2E) usando Espresso.
