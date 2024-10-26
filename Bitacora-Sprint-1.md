@@ -30,5 +30,19 @@
 2. **Tarea grupal**
    Se asigno como tarea grupal iniciar el desarrollo de las historias de usuarios. Se crearán las ramas de las features para iniciar desarrollo.
 
+## Reunión 3 - Viernes 25/10/2024
 
+### Actividades:
+
+1. **Estructura base del proyecto**
+   Se estableció una estructura base para el proyecto, organizando las carpetas y archivos según las convenciones establecidas.
+
+2. **Primeras contribuciones siguiendo Git Flow**
+   Se realizaron las primeras contribuciones al proyecto, siguiendo el estándar de Git Flow. Se crearon las ramas `develop` y `main`, y se iniciaron ramas específicas para las features de desarrollo.
+
+3. **Solución de errores de compilación**
+   Se abordaron y solucionaron varios errores de compilación identificados durante las primeras fases de desarrollo. Se ajustaron dependencias y configuraciones.
+
+4. **Ajuste de tareas en el backlog**
+   Se revisaron y ajustaron las tareas en el backlog. Se asignaron responsables y se reorganizaron los entregables para las próximas fases de desarrollo.
  
