@@ -45,4 +45,19 @@
 
 4. **Ajuste de tareas en el backlog**
    Se revisaron y ajustaron las tareas en el backlog. Se asignaron responsables y se reorganizaron los entregables para las próximas fases de desarrollo.
- 
+
+## Reunión 4 - Martes 29/10/2024
+
+### Actividades:
+
+1. **Revisión de HU2 (Detalle de Álbum)**  
+   Se realizó una sesión de pair programming entre los tres participantes, donde se revisó en detalle la *Historia de Usuario 2* relacionada con el detalle de álbum. Se discutieron implementaciones y se realizaron ajustes necesarios.
+
+2. **Lectura de tutoriales de pruebas con Espresso**  
+   Se llevó a cabo una lectura en conjunto de los tutoriales sobre pruebas con Espresso, enfocándose en las mejores prácticas y en la estructura de los tests.
+
+3. **Generación de pruebas E2E**  
+   Se realizaron pruebas para generar los tests end-to-end (E2E) utilizando Espresso, identificando áreas de mejora y posibles modificaciones en el código para asegurar la correcta funcionalidad.
+
+4. **Modificación del plan de pruebas**  
+   A partir de las pruebas realizadas, se discutieron y se dejo como tarea la modificación del plan de pruebas. Se asignaron responsables para esta tarea y se establecieron fechas límite para su finalización.
