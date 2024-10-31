@@ -47,8 +47,16 @@
      - Correcto uso de convenciones y estándares de codificación.
      - Revisar posibles problemas de rendimiento y código no utilizado.
      - Verificar la correcta separación de responsabilidades en la arquitectura MVVM.
-   - **Pruebas de Reconocimiento**:
    - **Pruebas End-to-End con Espresso**:
+     - **HU01 - Consultar catálogo de álbumes**
+         - **Visualización Completa del Catálogo**: Simular la carga completa del catálogo, validando que todos los álbumes se muestren de forma correcta.
+         - **Interacción con Álbumes**: Simular el scroll y selección de un álbum desde el catálogo, asegurando que el usuario puede visualizar más álbumes sin que la aplicación se ralentice o bloquee.
+         - **Retorno a la Pantalla Principal**: Validar que el usuario pueda regresar sin inconvenientes a la pantalla principal tras consultar el catálogo.
+      - **HU02 - Consultar la información detallada de un álbum**
+         - **Navegación desde el Catálogo hasta el Detalle**: Simular la interacción completa en la que el usuario accede al catálogo, selecciona un álbum y visualiza la información detallada, asegurando que todos los elementos de la vista de detalle se muestran sin problemas.
+         - **Interacción con Elementos del Álbum**: Simular la interacción del usuario con los elementos de la vista de detalle, como la lista de tracks.
+         - **Retorno a la Pantalla Principal**: Validar que el usuario pueda regresar sin inconvenientes a la pantalla principal tras consultar la información detallada de un álbum.
+
 
 ## **9. Resultados**
    - **Herramientas de Seguimiento**: Utilización de **GitHub Issues** y **GitHub Projects** para el seguimiento de errores encontrados.
