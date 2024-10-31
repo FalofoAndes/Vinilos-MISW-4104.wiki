@@ -54,7 +54,7 @@
          - **Retorno a la Pantalla Principal**: Validar que el usuario pueda regresar sin inconvenientes a la pantalla principal tras consultar el catálogo.
       - **HU02 - Consultar la información detallada de un álbum**
          - **Navegación desde el Catálogo hasta el Detalle**: Simular la interacción completa en la que el usuario accede al catálogo, selecciona un álbum y visualiza la información detallada, asegurando que todos los elementos de la vista de detalle se muestran sin problemas.
-         - **Interacción con Elementos del Álbum**: Simular la interacción del usuario con los elementos de la vista de detalle, como la lista de tracks.
+         - **Navegación desde detalle de Álbum a catálogo**: Simular el flujo completo del usuario al ingresar a la aplicación: navega al catálogo de álbumes, selecciona un álbum para ver su detalle y luego regresa al catálogo.
          - **Retorno a la Pantalla Principal**: Validar que el usuario pueda regresar sin inconvenientes a la pantalla principal tras consultar la información detallada de un álbum.
 
 
