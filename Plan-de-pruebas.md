@@ -49,7 +49,7 @@
      - Verificar la correcta separación de responsabilidades en la arquitectura MVVM.
    - **Pruebas End-to-End con Espresso**:
      - **HU01 - Consultar catálogo de álbumes**
-         - **Visualización Completa del Catálogo**: Simular la carga completa del catálogo, validando que todos los álbumes se muestren de forma correcta.
+         - **Visualización de albumes**: Validar que los álbum muestren toda la información en la vista de lista de álbumes.
          - **Interacción con Álbumes**: Simular el scroll y selección de un álbum desde el catálogo, asegurando que el usuario puede visualizar más álbumes sin que la aplicación se ralentice o bloquee.
          - **Retorno a la Pantalla Principal**: Validar que el usuario pueda regresar sin inconvenientes a la pantalla principal tras consultar el catálogo.
       - **HU02 - Consultar la información detallada de un álbum**
