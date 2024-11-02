@@ -62,5 +62,5 @@
    - **Herramientas de Seguimiento**: Utilización de **GitHub Issues** y **GitHub Projects** para el seguimiento de errores encontrados.
    - **Documentación de Resultados**:
      - Resultados de análisis estático se documentarán en reportes generados automáticamente por Lint.
-     - Los resultados de las pruebas de reconocimiento y E2E serán registrados y documentados en **GitHub Actions**. (Revisar uso de GH Actions)
+     - Los resultados de las pruebas de reconocimiento y E2E serán registrados y documentados en la wiki del proyecto
      - Los errores críticos serán revisados y corregidos.
