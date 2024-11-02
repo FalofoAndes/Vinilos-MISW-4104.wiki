@@ -17,4 +17,43 @@ En esta versión de Android, la aplicación funciona de manera fluida. No obstan
 ![image](https://github.com/user-attachments/assets/67e87469-212b-4215-9fbb-02b772ab65cf)
 
 
+# Pruebas e2e - Interacción con Álbumes
+
+## Objetivo
+Validar que el usuario puede navegar sin problemas a través del catálogo de álbumes, desplazarse y seleccionar un álbum específico. La prueba verifica que el `RecyclerView` que muestra los álbumes se desplaza adecuadamente y que se puede interactuar con un elemento específico (álbum) sin que la aplicación se ralentice o bloquee.
+
+## Pasos del Test
+
+1. **Navegación al Fragmento de Álbumes**  
+   - Simula un clic en el botón o elemento de navegación `selector_albums` que lleva al catálogo de álbumes.
+   - Este paso asegura que el usuario esté en la vista adecuada para interactuar con el catálogo de álbumes.
+
+2. **Esperar la Carga del Catálogo**
+   - Espera brevemente (2 segundos) para asegurar que los datos del catálogo se hayan cargado en el `RecyclerView` antes de continuar con el test.
+   - Esto ayuda a evitar fallos de sincronización en la prueba.
+
+3. **Verificación de Visibilidad del RecyclerView**
+   - Verifica que el `RecyclerView` con el ID `recycler_view_albums` esté visible en la pantalla.
+   - Esta verificación asegura que la vista se ha cargado correctamente antes de intentar interactuar con sus elementos.
+
+4. **Desplazarse hasta un Álbum Específico**
+   - Desplaza el `RecyclerView` hasta el elemento que contiene un álbum con el nombre específico "ejemplo 2".
+   - Este paso valida que el usuario puede desplazarse y encontrar un álbum en el catálogo.
+
+5. **Clic en el Botón "Ver" del Álbum Seleccionado**
+   - Realiza un clic en el botón `button_ver` dentro del mismo elemento del `RecyclerView` que contiene el álbum con el nombre "ejemplo 2".
+   - Este paso asegura que se puede interactuar con elementos específicos dentro de un ítem en el `RecyclerView`.
+
+## Notas Adicionales
+- Se utiliza un `ViewAction` personalizado `clickChildViewWithId(id: Int)` para permitir clics en subelementos dentro de un `ViewHolder` en el `RecyclerView`, en este caso, el botón `button_ver`.
+- La función `atPosition` permite realizar verificaciones sobre un elemento específico en una posición dentro del `RecyclerView`, aunque no se usa en este test en particular.
+
+---
+
+Esta prueba e2e simula el flujo de interacción del usuario con el catálogo de álbumes, verificando la visibilidad, la capacidad de desplazamiento, y la interacción con los elementos específicos del `RecyclerView`.
+
+
+### Resultado: 
+
+
 
