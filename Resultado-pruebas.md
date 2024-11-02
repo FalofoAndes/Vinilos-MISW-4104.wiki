@@ -55,5 +55,36 @@ Esta prueba e2e simula el flujo de interacción del usuario con el catálogo de 
 
 ### Resultado: 
 
+# Pruebas e2e - Interacción con detalle Albúm
+
+## Objetivo
+Validar que el usuario puede navegar sin problemas a través del catálogo de álbumes, desplazarse, seleccionar un álbum específico y retornar a la sección del listado y el home. La prueba verifica que el `RecyclerView` que muestra los álbumes se desplaza adecuadamente y que se puede interactuar con un elemento específico (álbum) sin que la aplicación se ralentice o bloquee. Se implementa un `EspressoIdlingResource` para que la aplicación espere las interacciones con el API del backend.
+
+## Pasos del Test
+
+1. **Navegación al Fragmento de Álbumes**  
+   - Simula un clic en el botón o elemento de navegación `selector_albums` que lleva al catálogo de álbumes.
+   - Este paso asegura que el usuario esté en la vista adecuada para interactuar con el catálogo de álbumes.
+
+2. **Verificación de Visibilidad del RecyclerView**
+   - Verifica que el `RecyclerView` con el ID `recycler_view_albums` esté visible en la pantalla.
+   - Esta verificación asegura que la vista se ha cargado correctamente antes de intentar interactuar con sus elementos.
+
+3. **Clic en el Botón "Ver" del primer Álbum**
+   - Realiza un clic en el botón `button_ver` dentro del mismo elemento del `RecyclerView` que contiene el álbum en la posición 0.
+   - Este paso asegura que se puede interactuar con elementos específicos dentro de un ítem en el `RecyclerView`.
+
+4. **Clic en el selector "Home"
+   - Realiza un clic en el selector `selector_home`.
+   - Valida la presencia de la imagen del home `central_image` con un parent `nav_host_fragment`.
+
+
+---
+
+Esta prueba e2e simula el flujo de interacción del usuario con el catálogo de álbumes, verificando la visibilidad, ver el detalle de un albúm, y la navegación desde los detalles al Home.
+
+
+### Resultado: 
+
 
 
