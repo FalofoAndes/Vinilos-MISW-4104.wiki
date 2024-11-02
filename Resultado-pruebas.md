@@ -18,9 +18,21 @@ En esta versión de Android, la aplicación funciona de manera fluida. No obstan
 
 
 # Pruebas e2e - Interacción con Álbumes
-
+## Test 1
 ## Objetivo
-Validar que el usuario puede navegar sin problemas a través del catálogo de álbumes, desplazarse y seleccionar un álbum específico. La prueba verifica que el `RecyclerView` que muestra los álbumes se desplaza adecuadamente y que se puede interactuar con un elemento específico (álbum) sin que la aplicación se ralentice o bloquee.
+1. Verificar que el primer álbum en la lista de álbumes contiene los elementos de interfaz album_name, album_release_date, y album_description visibles en pantalla, sin necesidad de desplazarse a un álbum específico.
+
+## Pasos del Test
+1. **Navegar al fragmento de álbumes desde la pantalla principal.**
+   - Realizar un clic en el botón o menú con el ID selector_albums.
+2. **Verificar que el RecyclerView de la lista de álbumes esté visible en pantalla.**
+   - Utilizar el método check de Espresso para confirmar que el RecyclerView con el ID recycler_view_albums está presente y visible.
+3. **Comprobar que los elementos album_name, album_release_date y album_description están visibles en el primer álbum de la lista (posición 0).**
+   - Utilizar el método atPosition para verificar la existencia de cada uno de estos elementos en el primer elemento del RecyclerView.
+
+## Test 2
+## Objetivo
+2. Validar que el usuario puede navegar sin problemas a través del catálogo de álbumes, desplazarse y seleccionar un álbum específico. La prueba verifica que el `RecyclerView` que muestra los álbumes se desplaza adecuadamente y que se puede interactuar con un elemento específico (álbum) sin que la aplicación se ralentice o bloquee.
 
 ## Pasos del Test
 
