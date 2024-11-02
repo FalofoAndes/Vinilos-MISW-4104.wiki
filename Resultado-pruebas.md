@@ -53,8 +53,6 @@ Validar que el usuario puede navegar sin problemas a través del catálogo de á
 Esta prueba e2e simula el flujo de interacción del usuario con el catálogo de álbumes, verificando la visibilidad, la capacidad de desplazamiento, y la interacción con los elementos específicos del `RecyclerView`.
 
 
-### Resultado: 
-
 # Pruebas e2e - Interacción con detalle Albúm
 
 ## Objetivo
@@ -84,7 +82,9 @@ Validar que el usuario puede navegar sin problemas a través del catálogo de á
 Esta prueba e2e simula el flujo de interacción del usuario con el catálogo de álbumes, verificando la visibilidad, ver el detalle de un albúm, y la navegación desde los detalles al Home.
 
 
-### Resultado: 
+# Resultados:
+![image](https://github.com/user-attachments/assets/504f9897-d889-4b99-9d87-61c94c1e0c59)
+ 
 
 
 
