@@ -33,6 +33,15 @@
 
 ## **6. Cronograma**
 
+| Semana              | Actividades de Pruebas                               | Detalles                                                                                          |
+|---------------------|-----------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| **20/10 - 26/10**  | **Pruebas Manuales**                                 | - Pruebas en distintos dispositivos y versiones de Android.<br>- Registro de incidencias visuales y de rendimiento en dispositivos variados. |
+|                     | **HU01: Pruebas E2E de Catálogo de Álbumes**         | - Validar visualización completa de álbumes en la vista de lista.<br>- Simular scroll y selección de un álbum desde el catálogo, asegurando que no haya bloqueos. |
+|                     | **HU02: Navegación Catálogo a Detalle**             | - Simular la navegación desde el catálogo hasta la vista de detalle para un álbum.                 |
+| **27/10 - 03/11**  | **HU01: Retorno a la Pantalla Principal**            | - Validar que el usuario pueda regresar sin inconvenientes a la pantalla principal tras consultar el catálogo. |
+|                     | **HU02: Navegación Detalle a Catálogo**             | - Validar el retorno al catálogo desde la vista de detalle del álbum.<br>- Comprobar que todos los elementos de la vista se carguen sin problemas. |
+|                     | **HU02: Retorno a la Pantalla Principal desde Detalle** | - Confirmar el retorno sin problemas a la pantalla principal desde la vista de detalle del álbum. |
+
 ## **7. Riesgos y Mitigación**
    - **Riesgos Identificados**:
      - Código no optimizado puede generar problemas de rendimiento.
