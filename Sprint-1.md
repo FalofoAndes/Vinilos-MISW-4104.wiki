@@ -2,4 +2,5 @@
   * [Bitácora Sprint 1](Bitacora-Sprint-1)
   * [Plan de pruebas](Plan-de-pruebas)
   * [Resultado pruebas](Resultado-pruebas)
-  * [APK release 1.0.0](https://github.com/FalofoAndes/Vinilos-MISW-4104/releases/tag/1.0.0/vinilos-release1.apk)
+  * [APK release 1.0.0](https://github.com/FalofoAndes/Vinilos-MISW-4104/releases/download/1.0.0/vinilos-release1.apk)
+
