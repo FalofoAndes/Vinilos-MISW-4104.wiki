@@ -120,7 +120,7 @@ Esta prueba e2e simula el flujo de interacción del usuario con el catálogo de 
 ---
 
 # Resultados:
-![image](https://github.com/user-attachments/assets/504f9897-d889-4b99-9d87-61c94c1e0c59)
+![image](https://github.com/user-attachments/assets/e8cc0e89-81e2-4aaf-ade6-1abee5b64844)
  
 
 
