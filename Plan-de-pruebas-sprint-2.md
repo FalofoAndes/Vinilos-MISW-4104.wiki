@@ -124,8 +124,7 @@ Y la información del artista debe ser completa y correcta
 ### HU04 - Consultar información detallada de artista
 
 #### Escenario 1: Ver detalles completos de un artista
-```
-gherkin
+```gherkin
 Dado que estoy en la lista de artistas
 Cuando selecciono un artista específico
 Entonces debo ver su perfil completo con toda la información
