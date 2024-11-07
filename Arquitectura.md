@@ -8,7 +8,7 @@
 ![DiagramasVinilos (1)](https://github.com/user-attachments/assets/bf3ed2ad-011e-4d3a-8f1e-6f9e3aa10ea5)
 
 ## Diagrama de paquetes
-![image](https://github.com/user-attachments/assets/0ea5f01c-13e0-4193-851e-fdb7f10324ff)
+![DiagramaPaquetesVinilosApp](https://github.com/user-attachments/assets/6cb9c472-44f4-418a-a655-d575f6340de8)
 
 
 ## Modelo de Datos
