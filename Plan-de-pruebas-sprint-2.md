@@ -56,11 +56,6 @@
  - Verificar funcionamiento de filtros.
  - Comprobar búsqueda de coleccionistas.
 
-#### Navegación y selección
- - Verificar proceso de selección de un coleccionista.
- - Comprobar que se puede acceder a más detalles.
- - Validar feedback visual al seleccionar.
-
 
 ### 2.2 Pruebas E2E con Espresso
 - Flujos completos de usuario
@@ -175,20 +170,21 @@ Y cada coleccionista debe mostrar su información básica
 6. Validar tiempo de carga inicial 
 7. Comprobar cache de imágenes
 
-#### Escenario 2: Coleccionista sin perfil
+#### Escenario 2: Regreso a la pantalla principal desde el catálogo de coleccionistas
 ```gherkin
-Dado que estoy en la lista de coleccionistas
-Cuando intento seleccionar un coleccionista que no tiene perfil detallado disponible
-Entonces debo ver un mensaje de error indicando que el perfil no está disponible
-Y debo permanecer en la lista de coleccionistas
+Dado que soy un usuario visitante
+Cuando navego al catálogo de coleccionistas
+Y presiono el botón de regresar
+Entonces debo ser redirigido a la pantalla principal
 ```
 
 **Pasos de prueba Espresso:**
-1. Abrir la lista de coleccionistas.
-2. Intentar seleccionar un coleccionista cuyo perfil detallado no está disponible (simular este estado en el backend o con datos de prueba).
-3. Verificar que se muestre un mensaje de error indicando que el perfil no está disponible.
-4. Comprobar que no se realiza ninguna transición y el usuario permanece en la lista de coleccionistas.
-5. Validar que el mensaje de error desaparezca después de unos segundos o tras cerrar la notificación.
+1. Navegar a la sección de coleccionistas.
+2. Presionar el botón de regresar.
+3. Verificar que la pantalla principal se muestra.
+4. Validar que no haya errores ni mensajes de advertencia en la interfaz.
+5. Comprobar que los elementos clave de la pantalla principal son visibles.
+6. Confirmar que el estado de la pantalla principal es consistente con la última visita.
 
 ## 5. Métricas de Calidad
 
