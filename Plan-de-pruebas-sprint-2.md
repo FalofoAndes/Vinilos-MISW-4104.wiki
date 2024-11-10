@@ -31,7 +31,7 @@
 
 #### Acceso al detalle
  - Verificar transición desde el listado al detalle.
- - Comprobar que la URL cambia apropiadamente.
+ - Comprobar que cambia de vista apropiadamente.
  - Validar que se puede volver al listado.
 
 #### Contenido del detalle
