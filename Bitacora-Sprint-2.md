@@ -23,3 +23,21 @@
 
 - **Creación de Tareas en el Tablero**  
   Se crearon y organizaron nuevas tareas en el tablero, asignando responsables y fechas de inicio.
+
+---
+
+## Reunión - Sábado 09/11/2024
+
+### Actividades:
+
+- **Terminación de Historias de Usuario HU03, HU04 y HU05**  
+Se completaron las historias de usuario HU03, HU04 y HU05, cumpliendo con los criterios de aceptación definidos y validando la correcta implementación de las funcionalidades en las revisiones de equipo.
+
+- **Aplicación de Microoptimizaciones**
+Se realizaron microoptimizaciones en el código, enfocadas en mejorar el rendimiento y la eficiencia en la ejecución de las principales funcionalidades de la aplicación.
+
+- **Pruebas E2E y de Rendimiento**  
+Se llevaron a cabo pruebas End-to-End (E2E) y de rendimiento para validar la estabilidad, escalabilidad y funcionalidad de la aplicación. Los resultados fueron documentados y analizados, destacando áreas de mejora y confirmando el cumplimiento de los objetivos de calidad.
+
+- **Actualización del Tablero de Backlog**
+Se actualizó el tablero de backlog, reflejando el progreso de las tareas completadas, priorizando las próximas actividades y asignando responsables para la siguiente iteración.
