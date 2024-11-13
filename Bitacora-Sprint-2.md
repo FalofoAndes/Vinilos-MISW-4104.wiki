@@ -41,3 +41,20 @@ Se llevaron a cabo pruebas End-to-End (E2E) y de rendimiento para validar la est
 
 - **Actualización del Tablero de Backlog**
 Se actualizó el tablero de backlog, reflejando el progreso de las tareas completadas, priorizando las próximas actividades y asignando responsables para la siguiente iteración.
+
+
+---
+
+## Reunión - Martes 12/11/2024
+
+### Actividades:
+
+- **Creación de Sección de Microoptimizaciones en la Wiki**  
+  Se creó una nueva sección en la wiki para documentar todas las microoptimizaciones realizadas, facilitando el seguimiento y la organización de los cambios.
+
+- **Creación de Sección de Perfilamiento en la Wiki**  
+  Se añadió una sección de perfilamiento en la wiki, donde se registrarán los resultados de las pruebas de rendimiento y análisis de cada historia de usuario (HU).
+
+- **División de Tareas para Microoptimizaciones y Perfilamiento**  
+  - **Perfilamiento**: Se decidió que el perfilamiento se realizará por cada HU, asignando a cada desarrollador la responsabilidad de perfilar las HU correspondientes con sus propios dispositivos móviles para garantizar condiciones de prueba más realistas.
+  - **Microoptimizaciones**: Se realizarán en ramas dedicadas de refactoring, permitiendo aislar los cambios de optimización y facilitar la revisión de código antes de su integración al repositorio principal.
