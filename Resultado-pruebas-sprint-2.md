@@ -47,10 +47,10 @@ Verificar que la aplicación puede desplazarse correctamente hasta el último ar
 
 ## Test 1: Verificar carga de la lista de coleccionistas
 
-###Objetivo
+### Objetivo
 Comprobar que la sección de coleccionistas muestra un listado con al menos un ítem cargado.
 
-###Pasos del test
+### Pasos del test
 
 1. **Navegación a la sección de coleccionistas**  
    Realizar clic en el elemento con ID `selector_collectors` para navegar a la sección de coleccionistas.
@@ -68,10 +68,10 @@ Comprobar que la sección de coleccionistas muestra un listado con al menos un �
 
 ## Test 2: Navegar de la lista de coleccionistas a la pantalla principal
 
-###Objetivo  
+### Objetivo  
 Validar la navegación entre la sección de coleccionistas y la pantalla principal.
 
-###Pasos del test  
+### Pasos del test  
 
 1. **Navegación a la sección de coleccionistas**  
    Realizar clic en el elemento con ID `selector_collectors` para acceder a la lista de coleccionistas.
