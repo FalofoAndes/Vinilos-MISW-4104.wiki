@@ -80,5 +80,21 @@ Conclusión:
 
 La gráfica muestra un comportamiento típico de una aplicación que carga datos e imágenes desde un servidor. Los picos coinciden con las acciones que requieren la descarga de información, y los tamaños de las peticiones parecen razonables. El código de estado 302 debería revisarse para asegurarse de que la redirección se maneja correctamente y no afecta el rendimiento.
 
+## Gráfica de bateria:
 
+![image](https://github.com/user-attachments/assets/11b60a89-2060-4ea8-b08a-040bb882ec16)
+
+Análisis considerando el proceso:
+
+Current (Corriente): La línea beige muestra la corriente consumida por el dispositivo. Observa los picos y valles:
+
+Picos: Los picos de corriente coinciden, en general, con las interacciones del usuario, como la navegación entre pantallas (Artistas, Álbumes, Coleccionistas), la carga de datos, y el desplazamiento en las listas.
+
+Valles: Los valles representan momentos de menor actividad, donde la aplicación consume menos energía.
+
+Aunque no podemos medir el impacto en la duración de la batería debido a la carga constante, la gráfica de corriente (Current) nos da información sobre la eficiencia energética de la aplicación:
+
+Interacciones con picos: Las transiciones entre Fragments, la carga de datos, y el scroll generan los mayores picos de consumo. Estos son los puntos clave.
+
+Consumo en detalle: El consumo de energía parece relativamente estable en las pantallas de detalle de artistas y álbumes, lo que sugiere una buena eficiencia en la visualización de información.
 
