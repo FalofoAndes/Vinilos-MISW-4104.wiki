@@ -1,5 +1,3 @@
-# Resultado pruebas sprint 2
-
 # Pruebas e2e - testDisplayArtistsListAlphabetically
 ## Test 1: Verificar orden alfabético de la lista de artistas
 
@@ -42,6 +40,56 @@ Verificar que la aplicación puede desplazarse correctamente hasta el último ar
     - Se verifica que el `TextView` con ID `text_performer_description` (que contiene la descripción del artista) sea visible en el `RecyclerView`.
     - Se verifica que el botón con ID `button_ver` (botón "Ver") sea visible en el `RecyclerView`.
 
+
+---
+
+# Pruebas E2E - Lista de Coleccionistas
+
+## Test 1: Verificar carga de la lista de coleccionistas
+
+###Objetivo
+Comprobar que la sección de coleccionistas muestra un listado con al menos un ítem cargado.
+
+###Pasos del test
+
+1. **Navegación a la sección de coleccionistas**  
+   Realizar clic en el elemento con ID `selector_collectors` para navegar a la sección de coleccionistas.
+
+2. **Verificación de visibilidad del RecyclerView**  
+   Verificar que el RecyclerView con ID `recycler_view_collectors` sea visible en la pantalla.
+
+3. **Verificación de elementos cargados**  
+   Comprobar que el RecyclerView contiene al menos un ítem utilizando el método `hasMinimumChildCount(1)`.
+
+4. **Verificación de un coleccionista específico**  
+   Validar que el coleccionista "Manolo Bellon" se muestra en la lista buscando un elemento con su nombre.
+
+---
+
+## Test 2: Navegar de la lista de coleccionistas a la pantalla principal
+
+###Objetivo  
+Validar la navegación entre la sección de coleccionistas y la pantalla principal.
+
+###Pasos del test  
+
+1. **Navegación a la sección de coleccionistas**  
+   Realizar clic en el elemento con ID `selector_collectors` para acceder a la lista de coleccionistas.
+
+2. **Verificación de visibilidad del RecyclerView**  
+   Verificar que el RecyclerView con ID `recycler_view_collectors` esté visible.
+
+3. **Interacción con un coleccionista específico**  
+   Realizar clic en el primer elemento del RecyclerView.
+
+4. **Verificación del detalle del coleccionista**  
+   Validar que el nombre "Manolo Bellon" aparece en el TextView con ID `collector_name`.
+
+5. **Navegación de vuelta a la pantalla principal**  
+   Realizar clic en el elemento con ID `selector_home` para regresar a la pantalla principal.
+
+6. **Verificación de elementos de la pantalla principal**  
+   Comprobar que la imagen central con ID `central_image` y el texto "Acerca de la app" con ID `acerca_de_app_text` son visibles.
 
 ---
 
