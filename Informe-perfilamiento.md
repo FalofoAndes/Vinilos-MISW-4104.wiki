@@ -37,7 +37,7 @@ Capacidad RAM Dispositivo: 4 GB
 
 ![image](https://github.com/user-attachments/assets/fe13d3a0-6537-4e67-97a7-c32ee0ace33a)
 
-El gráfico de CPU que proporcionaste muestra un uso de CPU relativamente bajo y estable durante el proceso descrito. Aquí tienes un análisis más detallado:
+El gráfico de CPU muestra un uso de CPU relativamente bajo y estable durante el proceso descrito.
 
 Uso general bajo: La línea punteada blanca, que representa el límite del 50% o 100% de uso de CPU, se mantiene muy por encima de la actividad real de la CPU. Esto indica que la aplicación no está consumiendo muchos recursos de CPU. El uso se mantiene mayormente por debajo del 20%.
 
@@ -58,7 +58,7 @@ Hilos: La actividad de los hilos de la aplicación parece estar bien distribuida
 
 ![image](https://github.com/user-attachments/assets/64966dae-1b98-4308-be0c-014bffb2f613)
 
-La gráfica proporcionada muestra el tráfico de red de la aplicación durante el proceso descrito. Analicemos la actividad de red en detalle, relacionándola con los pasos que indicados:
+La gráfica muestra el tráfico de red de la aplicación durante el proceso descrito. Se analiza la actividad de red en detalle, relacionándola con los pasos indicados:
 
 Primer pico (alrededor de 7.5s): Este pico se corresponde con la carga inicial de la lista de artistas (paso 2). La petición musicians (de tipo JSON y 2.6 KB) se realiza en este momento, descargando la información de los artistas.
 
@@ -206,3 +206,55 @@ Dado que el dispositivo estaba desconectado del cargador durante el perfilamient
 2. **Estabilidad del Dispositivo**: El hecho de que la capacidad y la carga no disminuyan visiblemente indica que el sistema en general está funcionando de manera eficiente, sin actividades de fondo que afecten la duración de la batería.
 
 3. **Sin Desgaste Energético Aparente**: Dado que la corriente se mantuvo estable y cercana a 0 µA, el comportamiento de la aplicación no hace consumo excesivo de energía incluso cuando el dispositivo no está conectado.
+
+
+## Perfilamiento 3
+
+```Dispositivo: Samsung Galaxy S22 Ultra
+Versión Android: 14
+Capacidad Memoria Dispositivo: 256 GB
+Capacidad RAM Dispositivo: 12 GB
+```
+
+**Gráfica completa:**
+![image](https://github.com/user-attachments/assets/a90e218c-277e-4bcc-b7df-03ea10d1f7b7)
+
+**Gráfica CPU:**
+![image](https://github.com/user-attachments/assets/0b824315-a51f-47fb-aa04-47e475dca600)
+
+1. **Activity / App Execution** (parte superior):
+   - Indica la actividad principal de la aplicación: `com.example.vinilos_app.ui.MainActivity` donde los puntos rosados representan los eventos ejecutados.
+
+2. **CPU Usage** (línea central):
+   - La línea discontinua muestra el **porcentaje de uso del CPU**.
+   - La línea verde y las áreas verdes reflejan picos y valles en el uso del CPU. Donde se evidencia un promedio de uso por debajo del 20%.
+
+3. **Threads**:
+   - Muestra la actividad de los diferentes **hilos** en ejecución.
+   - Las barras horizontales, como `RenderThread`, representan actividad en dichos hilos. 
+
+**Gráfica MEMORY**:
+![image](https://github.com/user-attachments/assets/530469b7-54dc-4ee5-8c85-1a81ce48798b)
+
+1. **Crecimiento Gradual del Consumo**:
+   - Hay un aumento progresivo del uso de memoria en los primeros 30 segundos, debido a las ejecuciones de los servicios del backend.
+
+2. **Segmentos de Memoria**:
+   - Las diferentes capas del gráfico representan:
+     - **Heap Activo (Azul)**: Representa la memoria activa asignada a los objetos actuales.
+     - **Heap Liberado (Marrón)**: Espacio asignado previamente que está disponible para reutilización.
+     - **Memoria Nativa (Verde)**: Uso de memoria fuera del heap administrado.
+
+**Gráfica NETWORK inspector**
+![image](https://github.com/user-attachments/assets/2598c1df-29d0-4b00-973d-e42053dfc466)
+
+1. **Picos de Actividad**:
+   - Se observan picos que representan los consumos al backend.
+
+2. **Estabilidad General**:
+   - La actividad de red es estable con pequeñas solicitudes a solicitud del usuario cuando navega en las secciones de la aplicación.
+
+3. **Detalles de las Solicitudes**:
+   - La mayoría de las solicitudes tienen un tamaño de transferencia mínimo, debido a las respuestas ligeras del backend.
+   - Los códigos de estado **304** indican que los recursos solicitados no han cambiado (respuesta "Not Modified"), optimizando el tráfico de red.
+   - Se identifican varios tiempos de transferencia por solicitud, que oscilan entre **200 ms y 800 ms**, dependiendo de la solicitud.
