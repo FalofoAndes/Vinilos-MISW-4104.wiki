@@ -43,7 +43,7 @@ Verificar que la aplicación puede desplazarse correctamente hasta el último ar
 
 ---
 
-# Pruebas E2E - Lista de Coleccionistas
+# Pruebas e2e - Lista de Coleccionistas
 
 ## Test 1: Verificar carga de la lista de coleccionistas
 
