@@ -98,3 +98,96 @@ Interacciones con picos: Las transiciones entre Fragments, la carga de datos, y 
 
 Consumo en detalle: El consumo de energía parece relativamente estable en las pantallas de detalle de artistas y álbumes, lo que sugiere una buena eficiencia en la visualización de información.
 
+## Perfilamiento 2
+
+Dispositivo: Samsung A34
+
+Versión Android: 14
+
+Capacidad Memoria Dispositivo: 6 GB
+
+Capacidad RAM Dispositivo: 83.5 GB / 128 GB
+
+
+**Gráfica completa:**
+
+![image](https://github.com/user-attachments/assets/98701e3d-23ba-47a4-b11f-0a1a418f8d5b)
+
+Voy a analizar la imagen de la gráfica de perfilamiento que has proporcionado. Un momento mientras proceso la información.
+
+### Análisis de Perfilamiento de la App Mobile
+
+**Resumen General:**
+
+1. **Uso de CPU:**
+   - **Consumo Relativamente Bajo:** La gráfica muestra un uso de CPU que rara vez supera el 20%, lo que es un buen indicativo de eficiencia. Esto sugiere que la app no sobrecarga el dispositivo, incluso durante la navegación o interacción.
+   - **Picos Intermitentes:** Se observan algunos picos breves, probablemente relacionados con interacciones específicas como la navegación entre pantallas o la carga de datos. Estos picos no son sostenidos, lo que implica que las operaciones intensivas son breves.
+
+2. **Hilos Activos:**
+   - **Distribución de Tareas en Múltiples Hilos:** Hay una buena distribución de tareas en hilos como `RenderThread` y `FinalizerDaemon`. Esto indica que la app maneja correctamente tareas de fondo sin afectar la interfaz de usuario.
+   - **Hilos Totales:** La gráfica muestra que hay 63 hilos en funcionamiento, lo que es manejable para un dispositivo con esta capacidad.
+
+3. **Uso de Memoria:**
+   - **Incremento Gradual:** La memoria utilizada por la app crece de manera gradual, sin picos abruptos, indicando que las operaciones son consistentes.
+   - **Valor Máximo:** Se observa un consumo de memoria que alcanza aproximadamente 64 MB, lo cual es razonable para aplicaciones de este tipo.
+
+**Gráfica NETWORK inspector**
+
+![image](https://github.com/user-attachments/assets/5f47745b-36da-4e39-88f8-4f0a2799f51d)
+
+
+### Análisis de Perfilamiento de Red
+
+La gráfica proporcionada detalla el tráfico de red generado por la aplicación durante un periodo de prueba. A continuación, se analiza la actividad en diferentes momentos:
+
+---
+
+#### Primer Pico (aproximadamente 5 segundos):
+- **Petición "musicians"**: 
+  - **Código de estado**: 304 (Not Modified)
+  - **Tiempo de respuesta**: ~1 s
+  - **Descripción**: Esta petición probablemente se realiza al cargar la lista de músicos en la aplicación. El código 304 indica que la respuesta no se ha modificado desde la última solicitud, lo que sugiere un uso eficiente del cache.
+
+#### Segundo Pico (alrededor de 10 segundos):
+- **Petición "albums"**:
+  - **Código de estado**: 304
+  - **Tiempo de respuesta**: ~411 ms
+  - **Descripción**: Similar al caso anterior, corresponde a la carga de la lista de álbumes. El tiempo de respuesta es adecuado, y el uso del código 304 nuevamente indica una estrategia de caché eficaz.
+
+#### Tercer Pico (aproximadamente 20 segundos):
+- **Imágenes cargadas (ej. 300.jpg)**:
+  - **Tipo**: JPEG
+  - **Códigos de estado**: 200 y 302
+  - **Tiempo de respuesta**: 482 ms y 797 ms
+  - **Descripción**: En este punto, se cargan imágenes de alta resolución relacionadas con los álbumes o artistas. Las redirecciones (código 302) sugieren que las URLs de las imágenes están redirigiendo correctamente a sus ubicaciones finales.
+
+#### Cuarto Pico (alrededor de 30 segundos):
+- **Petición "collectors"**:
+  - **Código de estado**: 304
+  - **Tiempo de respuesta**: ~309 ms
+  - **Descripción**: Relacionado con la carga de la sección de coleccionistas. El tiempo es eficiente y nuevamente muestra un uso efectivo del caché.
+
+---
+
+### Observaciones Generales:
+- **Códigos de Estado**: Los códigos 304 y 200 indican que la aplicación maneja adecuadamente el almacenamiento en caché y las solicitudes de recursos.
+- **Rendimiento de Red**: Los tiempos de respuesta están en un rango aceptable, incluso para las imágenes de mayor tamaño.
+- **Optimización de Redirecciones**: El código 302 para las imágenes indica que la aplicación está redirigiendo recursos, lo que puede ser optimizado para evitar peticiones adicionales.
+
+## Gráfica de bateria:
+
+![image](https://github.com/user-attachments/assets/11b60a89-2060-4ea8-b08a-040bb882ec16)
+
+Análisis considerando el proceso:
+
+Current (Corriente): La línea beige muestra la corriente consumida por el dispositivo. Observa los picos y valles:
+
+Picos: Los picos de corriente coinciden, en general, con las interacciones del usuario, como la navegación entre pantallas (Artistas, Álbumes, Coleccionistas), la carga de datos, y el desplazamiento en las listas.
+
+Valles: Los valles representan momentos de menor actividad, donde la aplicación consume menos energía.
+
+Aunque no podemos medir el impacto en la duración de la batería debido a la carga constante, la gráfica de corriente (Current) nos da información sobre la eficiencia energética de la aplicación:
+
+Interacciones con picos: Las transiciones entre Fragments, la carga de datos, y el scroll generan los mayores picos de consumo. Estos son los puntos clave.
+
+Consumo en detalle: El consumo de energía parece relativamente estable en las pantallas de detalle de artistas y álbumes, lo que sugiere una buena eficiencia en la visualización de información.
