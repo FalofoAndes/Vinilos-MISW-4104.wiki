@@ -23,11 +23,11 @@ A continuación, los análisis y resultados de cada uno de los perfilamientos:
 
 ## Perfilamiento 1
 
-Dispositivo: Xiaomi Readmi Note 9S
+```Dispositivo: Xiaomi Readmi Note 9S
 Versión Android: 10 QKQ1.191215.002
 Capacidad Memoria Dispositivo: 64 GB
 Capacidad RAM Dispositivo: 4 GB
-
+```
 
 **Gráfica completa:**
 
@@ -100,14 +100,11 @@ Consumo en detalle: El consumo de energía parece relativamente estable en las p
 
 ## Perfilamiento 2
 
-Dispositivo: Samsung A34
-
+```Dispositivo: Samsung A34
 Versión Android: 14
-
 Capacidad Memoria Dispositivo: 6 GB
-
 Capacidad RAM Dispositivo: 83.5 GB / 128 GB
-
+```
 
 **Gráfica completa:**
 
@@ -174,20 +171,38 @@ La gráfica proporcionada detalla el tráfico de red generado por la aplicación
 - **Rendimiento de Red**: Los tiempos de respuesta están en un rango aceptable, incluso para las imágenes de mayor tamaño.
 - **Optimización de Redirecciones**: El código 302 para las imágenes indica que la aplicación está redirigiendo recursos, lo que puede ser optimizado para evitar peticiones adicionales.
 
-## Gráfica de bateria:
+## Gráfica de batería:
 
-![image](https://github.com/user-attachments/assets/11b60a89-2060-4ea8-b08a-040bb882ec16)
+![image](https://github.com/user-attachments/assets/4e1154ba-5473-413f-ba59-37d92d9548d6)
 
-Análisis considerando el proceso:
+### Análisis de Perfilamiento de Batería con Dispositivo Desconectado del Cargador
 
-Current (Corriente): La línea beige muestra la corriente consumida por el dispositivo. Observa los picos y valles:
+Dado que el dispositivo estaba desconectado del cargador durante el perfilamiento, se pueden sacar conclusiones más relevantes sobre el impacto de la aplicación en el consumo de energía del dispositivo.
 
-Picos: Los picos de corriente coinciden, en general, con las interacciones del usuario, como la navegación entre pantallas (Artistas, Álbumes, Coleccionistas), la carga de datos, y el desplazamiento en las listas.
+---
 
-Valles: Los valles representan momentos de menor actividad, donde la aplicación consume menos energía.
+#### **1. Capacidad (Capacity)**  
+- **Estado**: 100% constante.
+- **Descripción**: La capacidad de la batería se mantuvo al 100% durante toda la prueba, lo que implica que la duración del perfilamiento fue corta o que el consumo energético de la aplicación es mínimo, ya que no se evidenció una disminución notable del porcentaje de carga.
 
-Aunque no podemos medir el impacto en la duración de la batería debido a la carga constante, la gráfica de corriente (Current) nos da información sobre la eficiencia energética de la aplicación:
+---
 
-Interacciones con picos: Las transiciones entre Fragments, la carga de datos, y el scroll generan los mayores picos de consumo. Estos son los puntos clave.
+#### **2. Carga (Charge)**  
+- **Nivel de carga**: 2,000,000 µAh.
+- **Descripción**: Este valor representa la capacidad máxima de la batería en microamperios hora (µAh). Durante el periodo de prueba, no se observó un impacto significativo en este valor, indicando un uso eficiente de energía por parte de la aplicación.
 
-Consumo en detalle: El consumo de energía parece relativamente estable en las pantallas de detalle de artistas y álbumes, lo que sugiere una buena eficiencia en la visualización de información.
+---
+
+#### **3. Corriente (Current)**  
+- **Consumo**: Fluctuaciones menores alrededor de 0 µA.
+- **Descripción**: Las variaciones en la corriente son prácticamente insignificantes, lo que sugiere que la aplicación no ejecuta operaciones intensivas que generen un consumo considerable de batería.
+
+---
+
+### Conclusiones:
+
+1. **Bajo Impacto Energético de la Aplicación**: A pesar de que el dispositivo estaba desconectado del cargador, el perfilamiento muestra que la aplicación tiene un consumo energético mínimo. Esto es ideal para extender la duración de la batería durante el uso de la app.
+
+2. **Estabilidad del Dispositivo**: El hecho de que la capacidad y la carga no disminuyan visiblemente indica que el sistema en general está funcionando de manera eficiente, sin actividades de fondo que afecten la duración de la batería.
+
+3. **Sin Desgaste Energético Aparente**: Dado que la corriente se mantuvo estable y cercana a 0 µA, el comportamiento de la aplicación no hace consumo excesivo de energía incluso cuando el dispositivo no está conectado.
