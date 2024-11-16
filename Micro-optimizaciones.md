@@ -128,3 +128,28 @@ Falta de contentDescription en ImageView: Se añade un contentDescription para d
 ![image](https://github.com/user-attachments/assets/799feaac-765a-457c-baaa-f99dbfd540e4)
 
 **Solución:** Se eliminaron los recursos que no están siendo utilizados y se marcó como de uso implícito a las advertencias en recursos como album_detail_fragment.xml, menu_main.xml, performer_detail_fragment.xml
+
+## Inspección final tras 1er ciclo
+
+![image](https://github.com/user-attachments/assets/362f7a82-f177-4bcd-a02c-350746bfdee9)
+
+### **Antes de las Optimizaciones**:
+- **Errores y Advertencias**:  
+  - **7 errores** y **104 advertencias**.
+  - Notable en "Correctness" con 26 advertencias y 7 errores.  
+  - **Performance** presenta **37 advertencias**.
+
+### **Después de las Optimizaciones**:
+- **Errores Reducidos**:  
+  - **Sin errores reportados**.
+  - Advertencias reducidas a **67 advertencias**.  
+
+### **Conclusiones**:
+1. **Mejoras Evidentes**: 
+   Se han eliminado todos los errores y se redujo significativamente el número de advertencias.
+   
+2. **Impacto en Desempeño y Usabilidad**: 
+   La disminución de errores en "Correctness" y "Performance" asegura una mejor experiencia.
+
+3. **Estrategia para Corrección**:
+   Identificar la eliminación progresiva de advertencias restantes.
