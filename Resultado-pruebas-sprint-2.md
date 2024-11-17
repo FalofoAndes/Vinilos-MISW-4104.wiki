@@ -1,4 +1,4 @@
-# Pruebas e2e - testDisplayArtistsListAlphabetically
+# Pruebas e2e - Lista de artistas
 ## Test 1: Verificar orden alfabético de la lista de artistas
 
 ### Objetivo
@@ -21,7 +21,7 @@ Comprobar que la lista de artistas en la sección "Artistas" se muestra en orden
     - Se compara la lista original `artistNames` con la lista ordenada `sortedArtistNames`.
     - Si las listas son iguales, la prueba pasa, lo que significa que los artistas se muestran en orden alfabético. Si las listas son diferentes, la prueba falla y se muestra el mensaje "La lista de artistas no está ordenada alfabéticamente".
 
-# Pruebas e2e - testScrollToLastArtistAndCheckDetails
+
 ## Test 2: Desplazamiento al último artista y verificación de detalles
 
 ### Objetivo
