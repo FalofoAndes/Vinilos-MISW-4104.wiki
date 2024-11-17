@@ -4,7 +4,7 @@
 
 ---
 
-## Análisis
+## Reflexión de la estimación de la iteración 1
 
 El Burn Down Chart muestra la evolución del trabajo restante en términos de puntos de historia durante el Sprint 1 (del 21/10/2024 al 03/11/2024).
 
