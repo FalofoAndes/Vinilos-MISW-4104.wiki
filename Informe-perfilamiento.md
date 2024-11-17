@@ -33,6 +33,20 @@ Capacidad RAM Dispositivo: 4 GB
 
 ![image](https://github.com/user-attachments/assets/2d044c70-fb75-4e5e-a4eb-0eb6915d0dec)
 
+CPU:
+
+Bajo uso general: El uso de CPU cercano a 0% durante la mayor parte del tiempo indica que la aplicación no realiza operaciones intensivas en procesador. Esto es positivo para la duración de la batería y el rendimiento general.
+
+Picos puntuales: Es posible que los pequeños picos en el uso de CPU correspondan a momentos específicos del proceso, como la navegación entre pantallas (Artistas, Álbumes, Coleccionistas), la carga de datos de las listas, o la carga de imágenes en los detalles. Sin una vista más granular del timeline de la CPU, es difícil precisar la causa de cada pico.
+
+Memoria:
+
+Incremento inicial y estabilización: El aumento inicial de memoria al correr la aplicación corresponde a la carga de recursos de la pantalla de inicio (Home). La estabilización posterior indica un consumo de memoria constante.
+
+Pequeños incrementos y Garbage Collection: Los dos picos de memoria probablemente se deben a la carga de datos e imágenes al navegar a las secciones de Artistas y Álbumes y a sus detalles. El hecho de que la memoria vuelva a bajar después de los picos indica que el Garbage Collector está funcionando correctamente y liberando memoria que ya no se utiliza. No se observan signos de fugas de memoria, ya que el consumo no crece indefinidamente.
+
+Nivel estable: El consumo de memoria se mantiene relativamente estable alrededor de 128MB después de la carga inicial, lo que indica una buena gestión de memoria durante la navegación y el scroll en las listas.
+
 **Gráfica CPU:**
 
 ![image](https://github.com/user-attachments/assets/fe13d3a0-6537-4e67-97a7-c32ee0ace33a)
@@ -53,6 +67,15 @@ Hilos: La actividad de los hilos de la aplicación parece estar bien distribuida
 **Gráfica MEMORY**:
 
 ![image](https://github.com/user-attachments/assets/7b8a51b9-c927-4223-b1d0-4cf6311639e2)
+
+1. **Crecimiento Gradual del Consumo**:
+   - Hay un aumento progresivo del uso de memoria en los primeros 30 segundos, debido a las ejecuciones de los servicios del backend.
+
+2. **Segmentos de Memoria**:
+   - Las diferentes capas del gráfico representan:
+     - **Heap Activo (Azul)**: Representa la memoria activa asignada a los objetos actuales.
+     - **Heap Liberado (Marrón)**: Espacio asignado previamente que está disponible para reutilización.
+     - **Memoria Nativa (Verde)**: Uso de memoria fuera del heap administrado.
 
 **Gráfica NETWORK inspector**
 
@@ -110,7 +133,6 @@ Capacidad RAM Dispositivo: 83.5 GB / 128 GB
 
 ![image](https://github.com/user-attachments/assets/98701e3d-23ba-47a4-b11f-0a1a418f8d5b)
 
-Voy a analizar la imagen de la gráfica de perfilamiento que has proporcionado. Un momento mientras proceso la información.
 
 ### Análisis de Perfilamiento de la App Mobile
 
