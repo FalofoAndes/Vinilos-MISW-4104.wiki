@@ -93,6 +93,46 @@ Validar la navegación entre la sección de coleccionistas y la pantalla princip
 
 ---
 
+# Pruebas e2e - Detalle de artistas
+## Test 1
+### Objetivo:
+Simular la navegación desde el catálogo de artistas hasta la vista de detalle de un artista, validando que todos los elementos (nombre del artista, imagen y descripción) se muestren correctamente.
+
+### Pasos del Test:
+1. Desde la pantalla principal, navegar al catálogo de artistas.
+2. Realizar clic en `selector_artists` para mostrar la lista de álbumes.
+3. Verificar que el `RecyclerView` con el ID `recycler_view_performers` esté visible en pantalla.
+4. Seleccionar el primer artista en la lista, asegurándose de que el botón `button_ver` sea visible y pueda hacer clic.
+5. Confirmar que los elementos `image_performer` esté visible en el detalle del artista seleccionado.
+
+
+## Tests 2 y 3
+### Objetivo
+Validar que el usuario puede navegar sin problemas a través del catálogo de artistas, desplazarse, seleccionar un artista específico y retornar a la sección del listado y el home. La prueba verifica que el `RecyclerView` que muestra los artistas se desplaza adecuadamente y que se puede interactuar con un elemento específico (artista) sin que la aplicación se ralentice o bloquee. Se implementa un `EspressoIdlingResource` para que la aplicación espere las interacciones con el API del backend.
+
+### Pasos del Test
+
+1. **Navegación al Fragmento de Artistas**  
+   - Simula un clic en el botón o elemento de navegación `selector_artists` que lleva al catálogo de artistas.
+   - Este paso asegura que el usuario esté en la vista adecuada para interactuar con el catálogo de artistas.
+
+2. **Verificación de Visibilidad del RecyclerView**
+   - Verifica que el `RecyclerView` con el ID `recycler_view_performers` esté visible en la pantalla.
+   - Esta verificación asegura que la vista se ha cargado correctamente antes de intentar interactuar con sus elementos.
+
+3. **Clic en el Botón "Ver" del primer Artista**
+   - Realiza un clic en el botón `button_ver` dentro del mismo elemento del `RecyclerView` que contiene el artista en la posición 0.
+   - Este paso asegura que se puede interactuar con elementos específicos dentro de un ítem en el `RecyclerView`.
+
+4. **Clic en el selector "Home"
+   - Realiza un clic en el selector `selector_home`.
+   - Valida la presencia de la imagen del home `central_image` con un parent `nav_host_fragment`.
+
+Esta prueba e2e simula el flujo de interacción del usuario con el catálogo de artistas, verificando la visibilidad, ver el detalle de un artista, y la navegación desde los detalles al Home.
+
+---
+
+
 # Resultados:
 
 ![image](https://github.com/user-attachments/assets/f54e7710-dd7d-4349-a8b6-31c028d5bec5)
