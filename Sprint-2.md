@@ -5,3 +5,4 @@
  * [Micro optimizaciones](micro-optimizaciones)
  * [Informe de perfilamiento](Informe-perfilamiento)
  * [Resultado pruebas](Resultado-pruebas-sprint-2)
+ * [APK release 2.0.0](https://github.com/FalofoAndes/Vinilos-MISW-4104/releases/download/2.0.0/vinilos-release2.apk)
