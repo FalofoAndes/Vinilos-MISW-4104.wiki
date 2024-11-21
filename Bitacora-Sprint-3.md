@@ -1,6 +1,6 @@
 # Bitácora Sprint 3
 
-**Fecha:** 18 de noviembre de 2024
+**Fecha:** 19 de noviembre de 2024
 
 ## Actividades realizadas:
 
