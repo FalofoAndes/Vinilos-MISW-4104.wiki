@@ -3,3 +3,4 @@
  * [Bitácora Sprint 3](Bitacora-Sprint-3)
  * [Plan de pruebas del sprint 3](Plan-de-pruebas-del-sprint-3)
  * [Micro optimizaciones sprint 3](Micro-optimizaciones-sprint-3)
+ * [Informe de perfilamiento sprint 3](Informe-de-perfilamiento-sprint-3)
