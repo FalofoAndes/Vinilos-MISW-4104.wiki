@@ -6,3 +6,4 @@
  * [Informe de perfilamiento sprint 3](Informe-de-perfilamiento-sprint-3)
  * [Resultado de pruebas sprint 3](Resultado-de-pruebas-Sprint-3)
  * [Informe buenas prácticas](Informe-buenas-practicas)
+ * [Análisis de accesibilidad](Analisis-de-accesibilidad)
