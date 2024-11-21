@@ -1,1 +1,1 @@
-# Informe buenas practicas
+# Informe buenas prácticas
