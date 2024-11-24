@@ -1,7 +1,6 @@
 # Informe de perfilamiento Sprint 3
 
-### Se realizará el perfilamiento en 3 dispositivos diferentes, en cada uno de estos se correrá el mismo
-proceso:
+### Se realizará el perfilamiento en 3 dispositivos diferentes, en cada uno de estos se correrá el mismo proceso:
 1. Se corre la aplicación por primera vez, se visualiza la pantalla inicial de home.
 2. Se ingresa a la opción "Artists", esto redirige a la lista de artistas.
 3. En la lista de artistas se hace scroll hacia arriba y hacia abajo.
