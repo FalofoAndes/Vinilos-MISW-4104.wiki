@@ -30,6 +30,6 @@ proceso:
 26. Se devuelve al home.
 
 A continuación, los análisis y resultados de cada uno de los perfilamientos:
-• Perfilamiento 1
-• Perfilamiento 2
-• Perfilamiento 3
+* Perfilamiento 1
+* Perfilamiento 2
+* Perfilamiento 3
