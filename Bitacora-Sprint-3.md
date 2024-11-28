@@ -14,3 +14,22 @@
    Estas entregas se programaron para la próxima reunión de esta semana.
 5. Se iniciará desde esta semana el desarrollo de las historias de usuario pendientes para este último ciclo.
 6. Se considerará la accesibilidad como un aspecto clave durante el desarrollo para asegurar la inclusión y usabilidad de la aplicación.
+
+
+**Fecha:** 26 de noviembre de 2024
+
+## Actividades Realizadas
+
+1. Organización del Trabajo en Tablero Kanban
+   - Se movieron las tareas correspondientes a su estado actual.
+   - Se dejaron tareas específicas enfocadas en mejorar la accesibilidad de la aplicación.
+   - Se asignaron tareas para actualizar los documentos de la wiki con la información más reciente antes de iniciar el perfilamiento en Android Studio.
+
+2. Revisión de Rama `develop`
+Se revisó la rama `develop` para asegurar que todas las actualizaciones estaban correctamente integradas y funcionando de acuerdo con los requisitos establecidos.
+
+3. Planificación de Perfilamiento
+Se discutió y planificó el inicio del perfilamiento en Android Studio como parte de las próximas actividades clave del equipo.
+
+4. Flujo de trabajo
+Se tomo la decisión de organizar el flujo de trabajo en especial para las micro optimizaciones en branches, así cómo para accesibilidad.  
