@@ -1,5 +1,17 @@
 # Resultado de pruebas Sprint 3
 ## Pruebas de reconocimiento
+### 1. Prueba aleatoria Monkey
+
+#### Codigo ejecutado:
+
+    adb shell monkey -p com.example.vinyls_jetpack_application -c android.intent.category.LAUNCHER --ignore-crashes --ignore-timeouts --monitor-native- 
+    crashes 500
+
+#### Log de resultados:
+
+#### Video de la prueba:
+
+
 ## Pruebas e2e 
 ### Pruebas e2e HU06 - Detalle de coleccionistas
 
