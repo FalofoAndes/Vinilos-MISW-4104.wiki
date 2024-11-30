@@ -31,7 +31,7 @@ Indica el número de eventos aleatorios que Monkey generará. Los eventos pueden
 #### Log de resultados:
 
 #### Video de la prueba:
-https://uniandes-my.sharepoint.com/:v:/g/personal/f_lozanof_uniandes_edu_co/EaRr2IJwsmtLlaA3xGmDLJYBfp54fb1cYK7GeG1BWUE0Ww?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pp3d0b
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_lozanof_uniandes_edu_co/EaRr2IJwsmtLlaA3xGmDLJYBfp54fb1cYK7GeG1BWUE0Ww?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pp3d0b)
 
 
 ## Pruebas e2e 
