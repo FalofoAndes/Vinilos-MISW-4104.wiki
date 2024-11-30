@@ -7,6 +7,27 @@
     adb shell monkey -p com.example.vinyls_jetpack_application -c android.intent.category.LAUNCHER --ignore-crashes --ignore-timeouts --monitor-native- 
     crashes 500
 
+* adb shell monkey
+Ejecuta la herramienta Monkey en el dispositivo conectado o emulador. Monkey genera eventos aleatorios en la aplicación para probar su robustez.
+
+* -p com.example.vinyls_jetpack_application
+Especifica el paquete de la aplicación objetivo. En este caso, la prueba solo se realiza en la aplicación com.example.vinyls_jetpack_application.
+
+* -c android.intent.category.LAUNCHER
+Indica que Monkey debe iniciar la aplicación como si fuera abierta desde el lanzador del sistema.
+
+* --ignore-crashes
+Ignora los errores por fallos en la aplicación (crashes) y continúa generando eventos.
+
+* --ignore-timeouts
+Ignora los errores de tiempo de espera y sigue ejecutando la prueba.
+
+* --monitor-native-crashes
+Monitorea fallos nativos (crashes a nivel de sistema o librerías nativas) y reporta esta información.
+
+* 500
+Indica el número de eventos aleatorios que Monkey generará. Los eventos pueden ser clics, toques, gestos, entradas de teclado, entre otros.
+
 #### Log de resultados:
 
 #### Video de la prueba:
