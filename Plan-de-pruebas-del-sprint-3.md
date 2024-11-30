@@ -72,10 +72,10 @@ Estas pruebas se realizan siguiendo un enfoque planificado y metódico, exploran
 ### Tecnologías recomendadas:
 
 #### Espresso
-* Una herramienta para realizar pruebas sistemáticas de UI. Ejemplo:
+* Una herramienta para realizar pruebas sistemáticas de UI. 
 
 #### UI Automator
-* Para pruebas sistemáticas en múltiples aplicaciones y configuraciones del sistema. Ejemplo:
+* Para pruebas sistemáticas en múltiples aplicaciones y configuraciones del sistema. 
 
 ### Recomendaciones Generales
 
