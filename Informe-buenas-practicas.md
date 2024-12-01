@@ -48,4 +48,6 @@ El uso de `.diskCacheStrategy(DiskCacheStrategy.ALL)` en Glide implementa una es
 * Diferenciación de colores para textos primarios y secundarios (@color/primary_text_color y @color/secondary_text_color) contribuye a un diseño más legible.
 * Los textos tienen tamaños claramente definidos (14sp, 16sp, 20sp) que garantizan legibilidad en diferentes dispositivos, mejorando la experiencia de usuarios con dificultades de visión.
 * Los márgenes y el padding uniformes hacen que el contenido sea más accesible visualmente, facilitando la interacción y lectura.
+* El tamaño mínimo de los componentes gráficos se ajusto a 48dp por 48dp
+* Se agregaron [content ](android:contentDescription) a los elementos significativos de la app. 
 
