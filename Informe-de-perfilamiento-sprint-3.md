@@ -98,3 +98,56 @@ Algunas solicitudes incluyeron redirecciones, lo que podría impactar levemente 
 Carga de Recursos en la Navegación:
 
 Durante el scroll en las listas y el cambio entre vistas (artistas, álbumes, coleccionistas), los recursos adicionales fueron cargados de manera progresiva, asegurando una experiencia fluida.
+
+## Perfilamiento 2
+
+```
+Dispositivo: Samsung Galaxy S22 Ultra
+Versión Android: 14
+Capacidad Memoria Dispositivo: 256 GB
+Capacidad RAM Dispositivo: 12 GB
+```
+
+**Gráfica completa:**
+![image](https://github.com/user-attachments/assets/90b30736-2d19-4ee2-8b62-5cb3e85a8356)
+
+**Gráfica CPU:**
+![image](https://github.com/user-attachments/assets/c62c54da-c3b6-4d43-8232-90ba84eff0d1)
+
+1. **Activity / App Execution** (parte superior):
+   - Indica la actividad principal de la aplicación: `com.example.vinilos_app.ui.MainActivity` donde los puntos rosados representan los eventos ejecutados.
+
+2. **CPU Usage** (línea central):
+   - La línea discontinua muestra el **porcentaje de uso del CPU**.
+   - La línea verde y las áreas verdes reflejan picos y valles en el uso del CPU. Donde se evidencia un promedio de uso por debajo del 20%.
+
+3. **Threads**:
+   - Muestra la actividad de los diferentes **hilos** en ejecución.
+   - Las barras horizontales, como `RenderThread`, representan actividad en dichos hilos. 
+
+**Gráfica MEMORY**:
+![image](https://github.com/user-attachments/assets/a5ccacf0-51a4-416f-b10f-5438b421aa6f)
+
+1. **Crecimiento Gradual del Consumo**:
+   - Hay un aumento progresivo del uso de memoria en los primeros 30 segundos, debido a las ejecuciones de los servicios del backend.
+
+2. **Segmentos de Memoria**:
+   - Las diferentes capas del gráfico representan:
+     - **Heap Activo (Azul)**: Representa la memoria activa asignada a los objetos actuales.
+     - **Heap Liberado (Marrón)**: Espacio asignado previamente que está disponible para reutilización.
+     - **Memoria Nativa (Verde)**: Uso de memoria fuera del heap administrado.
+
+**Gráfica NETWORK inspector**
+![image](https://github.com/user-attachments/assets/2598c1df-29d0-4b00-973d-e42053dfc466)
+
+1. **Picos de Actividad**:
+   - Se observan picos que representan los consumos al backend.
+
+2. **Estabilidad General**:
+   - La actividad de red es estable con pequeñas solicitudes a solicitud del usuario cuando navega en las secciones de la aplicación.
+
+3. **Detalles de las Solicitudes**:
+   - La mayoría de las solicitudes tienen un tamaño de transferencia mínimo, debido a las respuestas ligeras del backend.
+   - Los códigos de estado **304** indican que los recursos solicitados no han cambiado (respuesta "Not Modified"), optimizando el tráfico de red.
+   - Se identifican varios tiempos de transferencia por solicitud, que oscilan entre **200 ms y 800 ms**, dependiendo de la solicitud.
+
