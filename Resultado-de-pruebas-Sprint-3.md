@@ -33,6 +33,77 @@ Indica el número de eventos aleatorios que Monkey generará. Los eventos pueden
 
 #### Video de la prueba:
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_lozanof_uniandes_edu_co/EaRr2IJwsmtLlaA3xGmDLJYBfp54fb1cYK7GeG1BWUE0Ww?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=pp3d0b)
+### Pruebas exploratorias sistemática
+Codigo:
+
+
+    class RipperTest {
+
+    @Test
+    fun ripperTest() {
+        val device = UiDevice.getInstance(InstrumentationRegistry.getInstrumentation())
+
+        // Obtener el contexto de la aplicación y crear un directorio para capturas
+        val context = InstrumentationRegistry.getInstrumentation().targetContext
+        val screenshotDir = File(context.filesDir, "test_screenshots")
+        if (!screenshotDir.exists()) {
+            screenshotDir.mkdirs()
+        }
+
+        // Abre la aplicación desde el launcher
+        device.pressHome()
+        val appIcon = device.findObject(UiSelector().description("Vinyls_Jetpack_Application"))
+        if (appIcon.exists()) {
+            appIcon.clickAndWaitForNewWindow()
+        } else {
+            println("No se encontró el icono de la aplicación. Finalizando prueba.")
+            return
+        }
+
+        // Encuentra y recorre elementos interactivos
+        val elementCount = 20 // Define un número más alto para exploración amplia
+        for (i in 0 until elementCount) {
+            try {
+                val element = device.findObject(UiSelector().instance(i))
+                if (element.exists() && element.isEnabled) {
+                    println("Interactuando con el elemento: ${element.className}")
+
+                    // Realiza la acción dependiendo del tipo de elemento
+                    when {
+                        element.className.contains("Button", ignoreCase = true) -> {
+                            element.clickAndWaitForNewWindow()
+                        }
+                        element.className.contains("EditText", ignoreCase = true) -> {
+                            element.text = "Texto de prueba"
+                        }
+                        else -> {
+                            element.click()
+                        }
+                    }
+
+                    // Captura de pantalla después de la interacción
+                    val screenshot = File(screenshotDir, "ripper_test_step_$i.png")
+                    device.takeScreenshot(screenshot)
+                } else {
+                    println("Elemento no interactivo o inexistente en la posición: $i")
+                }
+            } catch (e: Exception) {
+                println("Error interactuando con el elemento: ${e.message}")
+            }
+        }
+
+        // Captura final de la pantalla al terminar la exploración
+        val finalScreenshot = File(screenshotDir, "ripper_test_final.png")
+        device.takeScreenshot(finalScreenshot)
+
+        println("Prueba de ripper testing completada. Las capturas de pantalla están en: ${screenshotDir.absolutePath}")
+    }
+    }
+
+
+Resultado:
+
+![image](https://github.com/user-attachments/assets/fa41bbc7-dbb5-4c59-be95-e501b993ff74)
 
 
 ## Pruebas e2e 
