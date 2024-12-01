@@ -32,3 +32,69 @@ A continuación, los análisis y resultados de cada uno de los perfilamientos:
 * Perfilamiento 1
 * Perfilamiento 2
 * Perfilamiento 3
+
+## Perfilamiento 1
+
+```
+Dispositivo: Xiaomi Readmi Note 9S
+Versión Android: 10 QKQ1.191215.002
+Capacidad Memoria Dispositivo: 64 GB
+Capacidad RAM Dispositivo: 4 GB
+```
+
+**Gráfica completa:**
+
+![image](https://github.com/user-attachments/assets/0e58cdd4-2a5f-41b0-9332-ea38176b9ca1)
+
+Consumo de CPU: El uso de CPU se mantiene relativamente bajo durante la mayor parte del flujo, con picos ocasionales durante las transiciones entre pantallas y al realizar scroll. Es importante investigar qué operaciones causan estos picos para optimizarlas.
+
+Consumo de memoria: El consumo de memoria muestra un incremento gradual a medida que se navega por la aplicación. Se observan caídas en el consumo de memoria al regresar a la pantalla Home, lo que sugiere que la liberación de recursos es generalmente efectiva. Sin embargo, es fundamental analizar si existen fugas de memoria que podrían causar un crecimiento descontrolado del consumo de memoria con el uso prolongado de la aplicación. Se recomienda realizar pruebas de uso extendido para confirmar esto.
+
+Eventos de "Jank": Los puntos rosados en la parte superior de la gráfica indican eventos de "jank" o fotogramas perdidos. Estos eventos interrumpen la fluidez de la animación y afectan la experiencia del usuario. Es crucial identificar la causa de estos eventos de "jank" y optimizar el código para evitarlos. Los "janks" parecen coincidir con la navegación y el scroll, lo que sugiere que la renderización de la UI podría ser un punto a optimizar.
+
+**Gráfica CPU:**
+
+![image](https://github.com/user-attachments/assets/132a17a4-fe7c-4d42-b99b-052b2ac36688)
+
+La aplicación "Vinilos" muestra un buen rendimiento en términos de consumo de CPU. En promedio menor al 20%, la línea azul, que representa el uso de CPU de la app, se mantiene consistentemente baja durante la mayor parte del flujo de uso. Esto indica que la aplicación es eficiente en el uso de recursos de CPU y no debería causar problemas de rendimiento relacionados con el procesador.
+
+Picos menores: Si bien la línea azul muestra algunos picos, estos son relativamente pequeños y de corta duración. No parecen ser motivo de preocupación, ya que no alcanzan niveles altos de uso de CPU.
+
+Hilos: La actividad en los hilos (sección inferior) también parece estar bien gestionada. No se observan bloqueos prolongados en el hilo principal que puedan afectar la capacidad de respuesta de la aplicación.
+
+Conclusión:
+
+En general, el rendimiento de la CPU de la aplicación "Vinilos" es satisfactorio. No se detectan problemas significativos de consumo de CPU que requieran optimización inmediata. Sin embargo, siempre es recomendable monitorear el rendimiento y buscar posibles mejoras, especialmente si se añaden nuevas funcionalidades o se realizan cambios importantes en el código.
+
+**Gráfica MEMORY**:
+
+![image](https://github.com/user-attachments/assets/bd8de79a-ee5c-4a07-99e1-c332901982c7)
+
+Liberación de memoria al regresar a Home: Se observa una disminución notable en el uso de memoria cada vez que el usuario regresa a la pantalla Home. Esto sugiere que la aplicación libera correctamente los recursos al destruir las Activities o Fragments, lo cual es crucial para evitar fugas de memoria. Los iconos de los basureros en la parte inferior indican la actividad del recolector de basura, que parece estar funcionando correctamente.
+
+Uso de memoria estable durante la navegación y el scroll: Durante la navegación entre secciones (Artists, Albums, Collectors) y el scroll dentro de las listas, el consumo de memoria se mantiene relativamente estable. Esto indica una buena gestión de los recursos durante estas operaciones comunes. No se observan incrementos drásticos de memoria que puedan indicar la carga excesiva de datos o la creación innecesaria de objetos.
+
+Picos de memoria controlados: Aunque hay picos de memoria asociados con operaciones como la creación de álbumes y la adición de tracks, estos picos son de magnitud moderada y la memoria se libera posteriormente. Esto sugiere que la aplicación maneja adecuadamente los recursos necesarios para estas operaciones y los libera cuando ya no se necesitan.
+
+
+**Gráfica NETWORK inspector**
+
+![image](https://github.com/user-attachments/assets/b588c41a-e16a-45f3-b49e-0219c2426a23)
+
+Observaciones del Monitoreo de Red
+Rendimiento de Carga:
+
+La carga de recursos como imágenes (cover.jpg, jpeg) y contenido HTML presentó tiempos aceptables. La mayoría de las solicitudes fueron servidas con estados HTTP 200 (éxito) o 304 (no modificado, respuesta desde caché).
+
+Los tiempos de respuesta de algunos recursos oscilaron entre 300 ms y 800 ms, lo cual es razonable en escenarios sin alta carga de usuarios.
+Eficiencia en el Uso de Caché:
+
+El uso de respuestas 304 indica que la aplicación está aprovechando la caché del navegador para evitar recargar recursos estáticos innecesariamente, optimizando el rendimiento.
+
+Redirecciones HTTP (302):
+
+Algunas solicitudes incluyeron redirecciones, lo que podría impactar levemente en el tiempo total de carga si no son esenciales. Es recomendable evaluar la necesidad de estas redirecciones.
+
+Carga de Recursos en la Navegación:
+
+Durante el scroll en las listas y el cambio entre vistas (artistas, álbumes, coleccionistas), los recursos adicionales fueron cargados de manera progresiva, asegurando una experiencia fluida.
