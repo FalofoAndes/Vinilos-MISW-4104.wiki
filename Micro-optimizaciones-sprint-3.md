@@ -1,4 +1,4 @@
-Micro optimizaciones sprint 3
+# **Micro optimizaciones sprint 3**
 
 **1. Hardcoded text**
 
