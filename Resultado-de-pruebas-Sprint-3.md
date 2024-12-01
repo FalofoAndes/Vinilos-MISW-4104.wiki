@@ -140,6 +140,60 @@ Verificar que al navegar al catálogo de coleccionistas y seleccionar el último
 
 ![image](https://github.com/user-attachments/assets/61f7addd-4e1c-4b45-8066-8f77640e2800)
 
+### Pruebas e2e HU07 - Crear un álbum
+### Test: `addAlbumCancelButton`
+
+Este test verifica que el botón de cancelar funciona correctamente cuando se está añadiendo un álbum.
+
+#### Pasos:
+
+1. **Navegar a la sección de álbumes**:
+   - Verifica que el elemento con el ID `selector_albums` esté visible.
+   - Realiza un clic en el elemento `selector_albums` para navegar a la lista de álbumes.
+
+2. **Navegar al formulario**:
+   - Realiza un clic en el botón flotante de añadir álbum (`fab_add_album`), lo que debería abrir el formulario de adición de álbum.
+
+3. **Ingresar el nombre del álbum**:
+   - Verifica que el campo de texto con el ID `albumName` esté visible.
+   - Ingresa el texto "New Album" en el campo `albumName`.
+
+4. **Cancelar la adición del álbum**:
+   - Realiza un clic en el botón de cancelación (`cancelAlbum`), lo que debería cerrar el formulario sin guardar el álbum.
+
+5. **Verificar si regreso a la lista**:
+   - Verifica que el elemento con el ID `selector_albums` esté visible nuevamente, indicando que el formulario de adición de álbum fue cerrado sin guardar.
+
+---
+
+### Test: `addAlbumFullForm`
+
+Este test verifica que el formulario para añadir un álbum se completa correctamente y se guarda sin errores.
+
+#### Pasos:
+
+1. **Navegar a la sección de álbumes**:
+   - Verifica que el elemento con el ID `selector_albums` esté visible.
+   - Realiza un clic en el elemento `selector_albums` para navegar a la lista de álbumes.
+
+2. **Navegar al formulario**:
+   - Realiza un clic en el botón flotante de añadir álbum (`fab_add_album`), lo que abrirá el formulario para añadir un nuevo álbum.
+
+3. **Ingresar la información del álbum**:
+   - Verifica que el campo de texto con el ID `albumName` esté visible y escribe "New Album" en el campo `albumName`.
+   - En el campo `albumCover`, ingresa la URL de la portada: "http://example.com/cover.jpg".
+   - En el campo `albumReleaseDate`, ingresa la fecha de lanzamiento del álbum: "2024-11-01".
+   - En el campo `albumDescription`, ingresa la descripción del álbum: "This is a new album".
+
+4. **Guardar el nuevo álbum**:
+   - Realiza un clic en el botón de guardar álbum (`saveAlbum`) para agregar el álbum a la lista.
+
+5. **Verificar que retorno al listado luego de guardar**:
+   - Verifica que el elemento con el ID `selector_albums` esté visible, lo que indica que la lista de álbumes ha sido actualizada y el nuevo álbum se muestra correctamente.
+
+#### Resultados
+![image](https://github.com/user-attachments/assets/4666bbb9-f08d-40d5-8310-2898978539c0)
+
 
 ---
 
