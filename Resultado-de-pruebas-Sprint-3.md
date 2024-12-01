@@ -139,3 +139,11 @@ Verificar que al navegar al catálogo de coleccionistas y seleccionar el último
 #### Resultados
 
 ![image](https://github.com/user-attachments/assets/61f7addd-4e1c-4b45-8066-8f77640e2800)
+
+
+---
+
+## Resultado tests
+![image](https://github.com/user-attachments/assets/99f515f7-7047-4b8c-8531-747228e913df)
+![image](https://github.com/user-attachments/assets/45724710-d2a5-4a51-a02c-de0839fbd5e0)
+
