@@ -217,3 +217,82 @@ Y el track no debe aparecer asociado al álbum en el catálogo
 4. Seleccionar el botón "Guardar".
 5. Verificar que aparece un mensaje de error indicando los campos obligatorios que faltan.
 6. Verificar que el track no aparece en la lista de tracks del álbum.
+
+## 5 Análisis de desempeño
+
+### Se realizará el perfilamiento en 3 dispositivos diferentes, en cada uno de estos se correrá el mismo proceso:
+1. Se corre la aplicación por primera vez, se visualiza la pantalla inicial de home.
+2. Se ingresa a la opción "Artists", esto redirige a la lista de artistas.
+3. En la lista de artistas se hace scroll hacia arriba y hacia abajo.
+4. Se da clic al artista “Adele Laurie Blue Adkins”, esto redirige al detalle del artista.
+5. En el detalle del artista se hace scroll hacia arriba y hacia abajo.
+6. Se devuelve a home.
+7. Se ingresa a la opción de Albums.
+8. En la lista de Albums se hace scroll hacia arriba y hacia abajo.
+9. Se da clic al Album “Buscando América”, esto redirige al detalle del Album.
+10. En el detalle del Album se hace scroll hacia arriba y hacia abajo.
+11. En el detalle del álbum, se verifica que exista una opción para asociar tracks al álbum (por ejemplo, un botón “Agregar tracks”).
+12. Se da clic en la opción y se muestra un formulario para agregar los tracks.
+13. Se completan los datos de los tracks.
+14. Se confirma la acción y se valida que los nuevos tracks se muestren en la lista de tracks del álbum.
+15. Se regresa a la lista de Albums.
+16. En la pantalla de álbumes, se verifica que exista una opción para agregar un nuevo álbum (por ejemplo, un botón “+” o “Crear álbum”).
+17. Se da clic en el botón y se abre el formulario para crear un nuevo álbum.
+18. Se completan los campos requeridos.
+19. Se confirma la acción.
+20. Se valida que el nuevo álbum se haya añadido a la lista de álbumes.
+21. Se devuelve al home.
+22. Se da clic a la opción “Collectors” y se hace scroll hacia arriba y hacia abajo.
+23. Se selecciona un coleccionista (ejemplo: Manolo Bellón), lo que redirige al detalle del coleccionista.
+24. En el detalle del coleccionista, se valida que se visualicen correctamente los datos
+25. Se regresa al listado de Collectors
+26. Se devuelve al home.
+
+A continuación, los análisis y resultados de cada uno de los perfilamientos:
+* Perfilamiento 1
+* Perfilamiento 2
+* Perfilamiento 3
+
+## 6. Revisión de accesibilidad
+
+#### 1. Instalar el *Accessibility Scanner*
+* **Descargar e instalar** el *Accessibility Scanner* desde la Google Play Store en el dispositivo de prueba.
+* Asegúrate de que la aplicación esté actualizada.
+
+#### 2. Configurar el *Accessibility Scanner*
+* **Habilitar la función** en el dispositivo:
+    * Abre la configuración de accesibilidad en el dispositivo.
+    * Activa el *Accessibility Scanner* como una herramienta de accesibilidad.
+
+#### 3. Ejecutar el *Accessibility Scanner* en la aplicación
+* **Abrir la aplicación** que deseas evaluar.
+* Abre el *Accessibility Scanner* y permite que la herramienta escanee la interfaz de usuario de la aplicación.
+* Realiza una exploración completa de la app para asegurarte de que se capturen todos los elementos interactivos y visuales.
+
+#### 4. Revisión de los resultados del análisis
+* **Analizar los resultados** mostrados por el *Accessibility Scanner*:
+    * Revisa las sugerencias sobre accesibilidad que se generan automáticamente.
+    * Las recomendaciones más comunes incluyen mejoras en el contraste, la legibilidad del texto, la descripción de imágenes y botones, la navegación mediante teclado y la interacción con elementos visuales.
+
+#### 5. Crear Issues para los problemas encontrados
+* **Registrar los problemas** encontrados en un sistema de gestión de proyectos (como Jira, GitHub Issues, o similar).
+* Detallar cada **problema específico** con su impacto en la accesibilidad.
+    * Ejemplos de problemas comunes:
+        * Elementos interactivos sin descripción.
+        * Textos que no tienen suficiente contraste con el fondo.
+        * Imágenes sin texto alternativo (alt text).
+        * Funcionalidades que no son accesibles para personas con movilidad limitada (como botones no etiquetados).
+        * Falta de compatibilidad con tecnologías asistivas (lectores de pantalla, navegación por teclado).
+
+#### 6. Priorización de Issues
+* **Priorizar los problemas** según su impacto en la accesibilidad de los usuarios:
+    * Alta prioridad: problemas críticos que afectan la usabilidad de la app para personas con discapacidad (por ejemplo, botones sin etiqueta, textos ilegibles, etc.).
+    * Media prioridad: problemas que mejoran la accesibilidad pero no son esenciales (por ejemplo, mejorar el contraste de algunos textos).
+    * Baja prioridad: problemas menores que podrían mejorar la experiencia de usuario, pero no afectan significativamente la accesibilidad (por ejemplo, sugerencias para mejorar la estética).
+
+#### 7. Implementación de los Issues más importantes
+* **Corregir los problemas más graves** que afectan a la accesibilidad de manera prioritaria:
+    * Añadir descripciones a los botones e imágenes importantes.
+    * Aumentar el contraste de los textos si es necesario.
+    * Garantizar que todos los elementos interactivos sean accesibles a través de tecnología asistiva (lectores de pantalla).
+    * Mejorar la navegación y la interacción para usuarios con movilidad reducida.
