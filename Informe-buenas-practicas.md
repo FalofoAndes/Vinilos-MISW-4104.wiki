@@ -24,7 +24,7 @@ El uso de `.diskCacheStrategy(DiskCacheStrategy.ALL)` en Glide implementa una es
 * Es ideal para aplicaciones con listas o galerías que requieren desplazamientos rápidos
 ---
 
-### 2. Uso de buenas practicas en la HU-06
+### 2. Uso de buenas practicas en las HU's
 
 #### Consumo de memoria:
 
