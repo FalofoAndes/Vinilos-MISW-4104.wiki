@@ -151,3 +151,29 @@ Capacidad RAM Dispositivo: 12 GB
    - Los códigos de estado **304** indican que los recursos solicitados no han cambiado (respuesta "Not Modified"), optimizando el tráfico de red.
    - Se identifican varios tiempos de transferencia por solicitud, que oscilan entre **200 ms y 800 ms**, dependiendo de la solicitud.
 
+## Perfilamiento 3
+
+```
+Dispositivo: Xiaomi Redmi Note 13 pro 5G
+Versión Android: 14
+Capacidad Memoria Dispositivo: 256 GB
+Capacidad RAM Dispositivo: 8 GB
+```
+
+**Gráfica completa:**
+![image](https://github.com/user-attachments/assets/dd3b6b74-f579-4916-b475-b27a111afffa)
+
+**Gráfica CPU:**
+![image](https://github.com/user-attachments/assets/0a40ccb1-f982-4b0c-adea-3febd450e7bf)
+
+Se observó un uso eficiente y estable de la CPU, con un consumo bajo de la app y picos moderados relacionados con operaciones normales, como consultas al catálogo y actualizaciones de la UI. Los hilos activos se mantuvieron constantes en 49, reflejando una buena gestión de recursos.
+
+**Gráfica MEMORY**:
+![image](https://github.com/user-attachments/assets/668f572e-7a93-474f-bc11-b4a22d515015)
+
+El uso de memoria de la app alcanzó un total de 184.7 MB, distribuidos principalmente entre memoria Native (75.8 MB), Graphics (57.9 MB) y Java (24 MB). El gráfico muestra un incremento gradual y constante en el uso de memoria, lo cual es esperado en pruebas que implican carga de datos y renderizado de interfaces gráficas. No se evidencian picos significativos ni fugas de memoria aparentes, lo que indica una gestión adecuada de recursos.
+
+**Gráfica NETWORK inspector**
+![image](https://github.com/user-attachments/assets/d288dcd0-23cb-46d4-b811-0fbd032192b9)
+
+Se registraron múltiples solicitudes de red, destacándose la consulta de recursos "musicians", "albums" y "tracks". Los tamaños de respuesta variaron entre 1.2 KB y 69.5 KB, todas en formato JSON con un tiempo de respuesta promedio de entre 455 ms y 811 ms, lo cual es aceptable para una aplicación móvil. El estado HTTP 200 indica que las respuestas fueron exitosas, y los picos en el gráfico reflejan momentos específicos de carga de datos, como cuando se consultaron catálogos o detalles de álbumes. En resumen, el uso de red fue eficiente.
